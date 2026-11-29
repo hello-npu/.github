@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="https://wikidocs.net/book/22190"><img src="./assets/cta.svg" alt="데모 바로 가기" width="420"/></a>
+<a href="https://wikidocs.net/book/22391"><img src="./assets/cta.svg" alt="데모 바로 가기" width="420"/></a>
 
 <br/><br/>
 
@@ -17,7 +17,7 @@
 
 <br/><br/>
 
-<a href="https://wikidocs.net/book/22190"><img src="./assets/demo.png" alt="데모 화면 미리보기. 누르면 데모로 이동합니다" width="88%"/></a>
+<a href="https://wikidocs.net/book/22391"><img src="./assets/demo.png" alt="데모 화면 미리보기. 누르면 데모로 이동합니다" width="88%"/></a>
 
 <sub>카드를 누르면 WikiDocs에서 바로 읽을 수 있습니다</sub>
 
@@ -38,7 +38,7 @@ GPU로 모델을 돌려 본 적은 있지만 NPU는 처음인 사람들이 모�
 <tr>
 <td width="50%" valign="top">
 <h3><img src="./assets/icon-book.svg" width="32" height="32" align="absmiddle" alt=""/>&nbsp;&nbsp;ebook</h3>
-세미나에서 발표하고 실습한 내용을 장별로 정리한 한국어 실전 가이드입니다. <a href="https://wikidocs.net/book/22190">WikiDocs에서 읽기</a>
+세미나에서 발표하고 실습한 내용을 장별로 정리한 한국어 실전 가이드입니다. <a href="https://wikidocs.net/book/22391">WikiDocs에서 읽기</a>
 </td>
 <td width="50%" valign="top">
 <h3><img src="./assets/icon-mic.svg" width="32" height="32" align="absmiddle" alt=""/>&nbsp;&nbsp;seminars</h3>
@@ -76,7 +76,7 @@ RBLN NPU에서 vLLM을 쓰기 위한 플러그인 코드입니다. 원본은 rbl
 |  | 11. 자주 막히는 것들 |
 |  | 12. 용어집 |
 
-책은 [WikiDocs](https://wikidocs.net/book/22190)에서 읽을 수 있습니다. 원고와 기여 방법은 [ebook 저장소](https://github.com/hello-npu/ebook)의 `CONTRIBUTING.md`에 있습니다.
+책은 [WikiDocs](https://wikidocs.net/book/22391)에서 읽을 수 있습니다. 원고와 기여 방법은 [ebook 저장소](https://github.com/hello-npu/ebook)의 `CONTRIBUTING.md`에 있습니다.
 
 <br/>
 
